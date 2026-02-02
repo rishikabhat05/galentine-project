@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Be My Galentine?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>💖 Galentine Week 💖</h1>
+    <p>15 Feb – 21 Feb</p>
+
+    <h2>Will you be my Galentine? 🫶</h2>
+
+    <div class="btns">
+      <button class="yes" onclick="yesClick()">YES 💕</button>
+      <button class="no" id="noBtn" onclick="noClick()">NO 😌</button>
+    </div>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("noBtn");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+
+    function yesClick() {
+      document.getElementById("msg").innerHTML =
+        "Yayyy! 💐 Best Galentine ever 💖";
+    }
+
+    function noClick() {
+      document.getElementById("msg").innerHTML =
+        "Try again 😜💗";
+    }
+  </script>
+
+</body>
+</html>
